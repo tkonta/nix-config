@@ -3,6 +3,7 @@
   nix.enable = false;
   # システムにインストールするパッケージ
   environment.systemPackages = with pkgs; [
+    gh
     git
     mise
   ];
@@ -129,7 +130,9 @@
         "google-japanese-ime"
         "google-drive"
         "raycast"
+        "claude-code"
         "coteditor"
+        "dbeaver-community"
         "orbstack"
       ];
 
