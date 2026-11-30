@@ -134,6 +134,7 @@
         "hammerspoon"
         "chatgpt"
         "codex"
+        "clamxav"
       ];
 
       # AppStore
