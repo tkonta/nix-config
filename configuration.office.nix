@@ -121,8 +121,8 @@
         "mas"
         # Xcode本体は xcodes install <version> で対応版を指定して導入する。
         "xcodes"
-#        "openjdk"
-#        "node"
+         "awscli"
+         "fzf"
       ];
       casks = [
 #        "google-chrome"
@@ -134,6 +134,8 @@
         "coteditor"
         "dbeaver-community"
         "orbstack"
+        "session-manager-plugin"
+        "sequel-ace"
       ];
 
       # AppStore
