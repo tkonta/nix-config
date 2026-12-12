@@ -9,6 +9,8 @@
     tree
     python3
     dockutil
+    # Emacsのsisが入力ソース（IME）の切り替えに使う。
+    macism
   ];
 
   # Alacritty本体はHomebrewではなくNix/Home Managerで管理する。
@@ -54,6 +56,8 @@
       epkgs.projectile
       epkgs.neotree
       epkgs."multiple-cursors"
+      # 入力ソース（IME）の自動切り替え。macOSではmacismを使う。
+      epkgs.sis
     ];
   };
 
