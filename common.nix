@@ -8,6 +8,7 @@
   # システムにインストールするパッケージ
   environment.systemPackages = with pkgs; [
     git
+    gh
   ];
 
   # Nixデーモンの自動アップグレードを有効化

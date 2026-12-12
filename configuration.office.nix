@@ -3,7 +3,6 @@
 {
   # システムにインストールするパッケージ
   environment.systemPackages = with pkgs; [
-    gh
     mise
   ];
 
