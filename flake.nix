@@ -40,6 +40,8 @@
           system = "aarch64-darwin";
 
           modules = [
+            # 会社用・自宅用の共通設定
+            ./common.nix
             configurationFile
             home-manager.darwinModules.home-manager
 
