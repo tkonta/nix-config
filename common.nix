@@ -117,6 +117,9 @@
       autoUpdate = true;      # `brew update`を実行
       #cleanup = "zap";       # 管理されていないFormulaeを削除
     };
+    taps = [
+      "glozahn/tap"
+    ];
     brews = [
       "mas"
       # Xcode本体は xcodes install <version> で対応版を指定して導入する。
@@ -127,6 +130,7 @@
       "google-drive"
       "raycast"
       "coteditor"
+      { name = "glozahn/tap/md-lite"; trusted = true; }
       "sequel-ace"
     ];
 
