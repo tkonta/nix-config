@@ -129,6 +129,7 @@
       "google-japanese-ime"
       "google-drive"
       "raycast"
+      "monitorcontrol"
       "coteditor"
       { name = "glozahn/tap/md-lite"; trusted = true; }
       "sequel-ace"
